@@ -344,5 +344,5 @@ MIT License - 详见 [LICENSE](LICENSE) 文件
 
 ## 作者
 
-- **巫伟鑫** - 初始版本
+- **lanyunayue** - 初始版本
 - 日期：2024-07-15
